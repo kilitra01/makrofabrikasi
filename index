@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>makrofabrikasi.com — Tek Tıkla Çalışan Niş Excel &amp; VBA Makro Şablonları</title>
+  <meta name="description" content="Aylık abonelik yok. Öğretmenler ve KOBİ'ler için yazıcı dostu, hazır otomasyon sistemleri.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#F8FAFC',
+            ink: '#1F2937',
+            accent: '#2563EB'
+          },
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background: #F8FAFC; color: #1F2937; }
+    [hidden] { display: none !important; }
+    section[id] { scroll-margin-top: 6.5rem; }
+    .filter-btn[aria-pressed="true"] {
+      background: #2563EB;
+      color: #fff;
+      border-color: #2563EB;
+    }
+    .faq-item[data-open="true"] .faq-panel { display: block; }
+    .faq-item[data-open="true"] .faq-icon { transform: rotate(45deg); }
+    @media print {
+      body { background: #fff !important; color: #111 !important; }
+      header, .no-print, .buy-btn { display: none !important; }
+      a { color: inherit !important; text-decoration: none !important; }
+      .card, .package-card, .faq-item { break-inside: avoid; box-shadow: none !important; border-color: #d1d5db !important; }
+      .faq-panel { display: block !important; }
+    }
+  </style>
+</head>
+<body class="bg-paper text-ink font-sans antialiased">
+  <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
+    <nav class="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-3 sm:flex-row sm:items-center sm:justify-between" aria-label="Ana menü">
+      <a href="#ust" class="text-lg font-semibold tracking-tight text-ink">makrofabrikasi.com</a>
+      <div class="flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium">
+        <a href="#urunler" class="text-ink hover:text-accent">Ürünler</a>
+        <a href="#paketler" class="text-ink hover:text-accent">Paketler</a>
+        <a href="#sss" class="text-ink hover:text-accent">SSS</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="ust">
+    <section class="border-b border-slate-200 bg-white">
+      <div class="mx-auto max-w-6xl px-4 py-14 sm:py-20">
+        <h1 class="max-w-3xl text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl">Tek Tıkla Çalışan Niş Excel &amp; VBA Makro Şablonları</h1>
+        <p class="mt-4 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">Aylık abonelik yok. Öğretmenler ve KOBİ'ler için yazıcı dostu, hazır otomasyon sistemleri.</p>
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a href="#urunler" class="inline-flex items-center justify-center rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-white hover:bg-blue-700">Ürünleri İncele</a>
+          <a href="#paketler" class="inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-ink hover:border-accent hover:text-accent">Mega Paketleri Gör</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="urunler" class="mx-auto max-w-6xl px-4 py-14">
+      <div class="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <h2 class="text-2xl font-bold sm:text-3xl">Ürünler</h2>
+          <p class="mt-2 text-slate-600">Tek seferlik ödeme. Hazır Excel dosyası, yazıcı dostu çıktılar.</p>
+        </div>
+        <div class="no-print flex flex-wrap gap-2" role="group" aria-label="Ürün filtreleri">
+          <button type="button" class="filter-btn rounded-full border border-slate-300 bg-white px-4 py-2 text-sm font-medium" data-filter="all" aria-pressed="true">Tümü</button>
+          <button type="button" class="filter-btn rounded-full border border-slate-300 bg-white px-4 py-2 text-sm font-medium" data-filter="egitim" aria-pressed="false">Eğitim &amp; Öğretmen</button>
+          <button type="button" class="filter-btn rounded-full border border-slate-300 bg-white px-4 py-2 text-sm font-medium" data-filter="kobi" aria-pressed="false">Bölgesel &amp; KOBİ</button>
+        </div>
+      </div>
+
+      <div id="urun-grid" class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <article class="card flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white" data-category="egitim">
+          <div class="flex h-40 items-center justify-center border-b border-slate-200 bg-slate-100 text-sm text-slate-500">Ekran görüntüsü</div>
+          <div class="flex flex-1 flex-col p-5">
+            <p class="text-xs font-medium uppercase tracking-wide text-accent">Eğitim &amp; Öğretmen</p>
+            <h3 class="mt-2 text-lg font-semibold leading-snug">TYMM Açık Uçlu Sınav &amp; Öğrenme Çıktısı Analiz Motoru</h3>
+            <ul class="mt-4 list-disc space-y-1 pl-5 text-sm text-slate-600">
+              <li>Açık uçlu sınav puanlarını öğrenme çıktılarına göre toplar.</li>
+              <li>TYMM uyumlu sınıf ve öğrenci analiz tablosu üretir.</li>
+              <li>Yazıcı dostu A4 özet rapor hazırlar.</li>
+            </ul>
+            <div class="mt-auto flex items-center justify-between gap-3 pt-5">
+              <p class="text-xl font-bold">249 TL</p>
+              <a href="#" class="buy-btn inline-flex rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700">Hemen Satın Al</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white" data-category="egitim">
+          <div class="flex h-40 items-center justify-center border-b border-slate-200 bg-slate-100 text-sm text-slate-500">Ekran görüntüsü</div>
+          <div class="flex flex-1 flex-col p-5">
+            <p class="text-xs font-medium uppercase tracking-wide text-accent">Eğitim &amp; Öğretmen</p>
+            <h3 class="mt-2 text-lg font-semibold leading-snug">4'lü Rubrik &amp; Otomatik Geri Bildirim Üretici</h3>
+            <ul class="mt-4 list-disc space-y-1 pl-5 text-sm text-slate-600">
+              <li>Dört ölçütlü rubrikle puanlamayı standartlaştırır.</li>
+              <li>Puanlara göre otomatik yazılı geri bildirim üretir.</li>
+              <li>Öğrenci ve sınıf özetini yazdırılabilir listeler.</li>
+            </ul>
+            <div class="mt-auto flex items-center justify-between gap-3 pt-5">
+              <p class="text-xl font-bold">199 TL</p>
+              <a href="#" class="buy-btn inline-flex rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700">Hemen Satın Al</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white" data-category="egitim">
+          <div class="flex h-40 items-center justify-center border-b border-slate-200 bg-slate-100 text-sm text-slate-500">Ekran görüntüsü</div>
+          <div class="flex flex-1 flex-col p-5">
+            <p class="text-xs font-medium uppercase tracking-wide text-accent">Eğitim &amp; Öğretmen</p>
+            <h3 class="mt-2 text-lg font-semibold leading-snug">Optik Okuyucu (Sekonic vb.) Ham Veri Temizleyici</h3>
+            <ul class="mt-4 list-disc space-y-1 pl-5 text-sm text-slate-600">
+              <li>Sekonic ve benzeri okuyucu ham çıktısını temizler.</li>
+              <li>Boş, hatalı ve uyumsuz kayıtları ayıklar.</li>
+              <li>Analize hazır düzenli Excel tablosu oluşturur.</li>
+            </ul>
+            <div class="mt-auto flex items-center justify-between gap-3 pt-5">
+              <p class="text-xl font-bold">299 TL</p>
+              <a href="#" class="buy-btn inline-flex rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700">Hemen Satın Al</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white" data-category="kobi">
+          <div class="flex h-40 items-center justify-center border-b border-slate-200 bg-slate-100 text-sm text-slate-500">Ekran görüntüsü</div>
+          <div class="flex flex-1 flex-col p-5">
+            <p class="text-xs font-medium uppercase tracking-wide text-accent">Bölgesel &amp; KOBİ</p>
+            <h3 class="mt-2 text-lg font-semibold leading-snug">Günlük Tur / Tekne Bilet, Acente Komisyonu &amp; Yolcu Manifestosu</h3>
+            <ul class="mt-4 list-disc space-y-1 pl-5 text-sm text-slate-600">
+              <li>Günlük tur ve tekne bilet satışını tek tabloda izler.</li>
+              <li>Acente komisyonunu otomatik hesaplar.</li>
+              <li>Yolcu manifestosunu yazdırılabilir listeler.</li>
+            </ul>
+            <div class="mt-auto flex items-center justify-between gap-3 pt-5">
+              <p class="text-xl font-bold">599 TL</p>
+              <a href="#" class="buy-btn inline-flex rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700">Hemen Satın Al</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white" data-category="kobi">
+          <div class="flex h-40 items-center justify-center border-b border-slate-200 bg-slate-100 text-sm text-slate-500">Ekran görüntüsü</div>
+          <div class="flex flex-1 flex-col p-5">
+            <p class="text-xs font-medium uppercase tracking-wide text-accent">Bölgesel &amp; KOBİ</p>
+            <h3 class="mt-2 text-lg font-semibold leading-snug">Butik Villa / Apart Kapora &amp; Günlük Temizlik Takvimi</h3>
+            <ul class="mt-4 list-disc space-y-1 pl-5 text-sm text-slate-600">
+              <li>Kapora ve kalan ödemeyi rezervasyon bazında takip eder.</li>
+              <li>Giriş-çıkış günlerine göre temizlik takvimi üretir.</li>
+              <li>Günlük doluluk ve iş listesini yazdırılabilir sunar.</li>
+            </ul>
+            <div class="mt-auto flex items-center justify-between gap-3 pt-5">
+              <p class="text-xl font-bold">599 TL</p>
+              <a href="#" class="buy-btn inline-flex rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700">Hemen Satın Al</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white" data-category="kobi">
+          <div class="flex h-40 items-center justify-center border-b border-slate-200 bg-slate-100 text-sm text-slate-500">Ekran görüntüsü</div>
+          <div class="flex flex-1 flex-col p-5">
+            <p class="text-xs font-medium uppercase tracking-wide text-accent">Bölgesel &amp; KOBİ</p>
+            <h3 class="mt-2 text-lg font-semibold leading-snug">Klima, Kombi &amp; Teknik Servis Periyodik Bakım Hatırlatıcı</h3>
+            <ul class="mt-4 list-disc space-y-1 pl-5 text-sm text-slate-600">
+              <li>Klima, kombi ve cihaz bakım tarihlerini kaydeder.</li>
+              <li>Yaklaşan periyodik bakımlar için hatırlatma listesi çıkarır.</li>
+              <li>Müşteri ve cihaz geçmişini tek dosyada tutar.</li>
+            </ul>
+            <div class="mt-auto flex items-center justify-between gap-3 pt-5">
+              <p class="text-xl font-bold">399 TL</p>
+              <a href="#" class="buy-btn inline-flex rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700">Hemen Satın Al</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="paketler" class="border-y border-slate-200 bg-white">
+      <div class="mx-auto max-w-6xl px-4 py-14">
+        <h2 class="text-2xl font-bold sm:text-3xl">Mega Paketler</h2>
+        <p class="mt-2 text-slate-600">Üç ürünü birlikte alın, tek seferlik ödeyin.</p>
+        <div class="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-2">
+          <article class="package-card rounded-xl border border-slate-200 bg-paper p-6 sm:p-8">
+            <p class="text-sm font-medium text-accent">%33 avantaj</p>
+            <h3 class="mt-2 text-2xl font-bold">Tüm Eğitim Mega Paketi (3 Ürün)</h3>
+            <p class="mt-3 text-slate-600">TYMM analiz motoru, 4'lü rubrik üretici ve optik okuyucu temizleyici birlikte.</p>
+            <p class="mt-6 text-slate-500"><span class="line-through">747 TL</span></p>
+            <p class="text-3xl font-bold">499 TL</p>
+            <a href="#" class="buy-btn mt-6 inline-flex rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-white hover:bg-blue-700">Hemen Satın Al</a>
+          </article>
+          <article class="package-card rounded-xl border border-slate-200 bg-paper p-6 sm:p-8">
+            <p class="text-sm font-medium text-accent">%25 avantaj</p>
+            <h3 class="mt-2 text-2xl font-bold">Tüm KOBİ Mega Paketi (3 Ürün)</h3>
+            <p class="mt-3 text-slate-600">Tur/tekne takip, villa-apart takvim ve teknik servis bakım hatırlatıcı birlikte.</p>
+            <p class="mt-6 text-slate-500"><span class="line-through">1.597 TL</span></p>
+            <p class="text-3xl font-bold">1.199 TL</p>
+            <a href="#" class="buy-btn mt-6 inline-flex rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-white hover:bg-blue-700">Hemen Satın Al</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sss" class="mx-auto max-w-3xl px-4 py-14">
+      <h2 class="text-2xl font-bold sm:text-3xl">Sıkça Sorulan Sorular</h2>
+      <div class="mt-8 space-y-3" id="faq">
+        <div class="faq-item rounded-xl border border-slate-200 bg-white" data-open="false">
+          <h3>
+            <button type="button" class="faq-toggle flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-base font-semibold" aria-expanded="false">
+              <span>Aylık abonelik var mı?</span>
+              <span class="faq-icon text-xl leading-none text-accent" aria-hidden="true">+</span>
+            </button>
+          </h3>
+          <div class="faq-panel hidden px-5 pb-4 text-sm leading-relaxed text-slate-600">
+            Hayır. Aylık abonelik yoktur. Ürünler tek seferlik ödeme ile satılır; ek aylık ücret alınmaz.
+          </div>
+        </div>
+        <div class="faq-item rounded-xl border border-slate-200 bg-white" data-open="false">
+          <h3>
+            <button type="button" class="faq-toggle flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-base font-semibold" aria-expanded="false">
+              <span>Dosyalar nasıl teslim ediliyor?</span>
+              <span class="faq-icon text-xl leading-none text-accent" aria-hidden="true">+</span>
+            </button>
+          </h3>
+          <div class="faq-panel hidden px-5 pb-4 text-sm leading-relaxed text-slate-600">
+            Dosyalar satın alma bağlantısı üzerinden teslim edilir. Ödeme sonrası indirme bilgisi Shopier veya Kreosus üzerinden iletilir. Mağaza adresi henüz yer tutucudur.
+          </div>
+        </div>
+        <div class="faq-item rounded-xl border border-slate-200 bg-white" data-open="false">
+          <h3>
+            <button type="button" class="faq-toggle flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-base font-semibold" aria-expanded="false">
+              <span>Makroları nasıl etkinleştiririm?</span>
+              <span class="faq-icon text-xl leading-none text-accent" aria-hidden="true">+</span>
+            </button>
+          </h3>
+          <div class="faq-panel hidden px-5 pb-4 text-sm leading-relaxed text-slate-600">
+            Excel dosyasını açtıktan sonra güvenlik uyarısında İçeriği Etkinleştir seçeneğini kullanın. Kalıcı izin için Excel Güven Merkezi ayarlarından makro çalıştırmaya izin verin.
+          </div>
+        </div>
+        <div class="faq-item rounded-xl border border-slate-200 bg-white" data-open="false">
+          <h3>
+            <button type="button" class="faq-toggle flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-base font-semibold" aria-expanded="false">
+              <span>Yazıcı çıktıları toner dostu mu?</span>
+              <span class="faq-icon text-xl leading-none text-accent" aria-hidden="true">+</span>
+            </button>
+          </h3>
+          <div class="faq-panel hidden px-5 pb-4 text-sm leading-relaxed text-slate-600">
+            Evet. Çıktılar açık arka plan, düşük toner kullanımı ve A4 kâğıt düzenine göre hazırlanmıştır.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white">
+    <div class="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-8 text-sm text-slate-600 sm:flex-row sm:items-center sm:justify-between">
+      <p>© 2026 makrofabrikasi.com — Tüm hakları saklıdır.</p>
+      <p>WhatsApp: 05XX XXX XX XX · E-posta: iletisim@ornek.placeholder</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var buttons = document.querySelectorAll('.filter-btn');
+      var cards = document.querySelectorAll('#urun-grid .card');
+
+      function applyFilter(filter) {
+        cards.forEach(function (card) {
+          var match = filter === 'all' || card.getAttribute('data-category') === filter;
+          card.hidden = !match;
+        });
+        buttons.forEach(function (btn) {
+          var active = btn.getAttribute('data-filter') === filter;
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          applyFilter(btn.getAttribute('data-filter'));
+        });
+      });
+
+      var items = document.querySelectorAll('.faq-item');
+      items.forEach(function (item) {
+        var toggle = item.querySelector('.faq-toggle');
+        var panel = item.querySelector('.faq-panel');
+        toggle.addEventListener('click', function () {
+          var willOpen = item.getAttribute('data-open') !== 'true';
+          items.forEach(function (other) {
+            other.setAttribute('data-open', 'false');
+            other.querySelector('.faq-toggle').setAttribute('aria-expanded', 'false');
+            other.querySelector('.faq-panel').classList.add('hidden');
+          });
+          if (willOpen) {
+            item.setAttribute('data-open', 'true');
+            toggle.setAttribute('aria-expanded', 'true');
+            panel.classList.remove('hidden');
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
